@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex Provider Sync Plugin Installer"
+  short_description: "Install the Codex provider sync plugin wrapper"
+  default_prompt: "Use $codex-provider-sync-plugin-installer to install and enable the Codex Provider Sync plugin."
